@@ -1,0 +1,360 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f4f6fa;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ff5e57;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff5e57;
+}
+
+.nav-btn {
+  padding: 10px 25px;
+  background: #ff5e57;
+  border: none;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #e04842;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url("https://images.unsplash.com/photo-1501785888041-af3ef285b470")
+  no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.hero-content button {
+  padding: 14px 35px;
+  background: #ff5e57;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-content button:hover {
+  background: #e04842;
+}
+
+/* ================= SERVICES ================= */
+
+.services {
+  padding: 100px 80px;
+  text-align: center;
+  background: linear-gradient(135deg, #f8f9ff, #eef2ff);
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  width: 280px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #ff5e57;
+  color: white;
+}
+
+/* ================= DESTINATIONS ================= */
+
+.destinations {
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.destination-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.box {
+  width: 300px;
+  height: 350px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.paris {
+  background-image: url("https://images.unsplash.com/photo-1502602898657-3e91760cbb34");
+}
+
+.maldives {
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+}
+
+.dubai {
+  background-image: url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c");
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  width: 100%;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.box:hover .overlay {
+  background: rgba(255,94,87,0.9);
+}
+
+/* ================= PACKAGES ================= */
+
+.packages {
+  padding: 100px 80px;
+  text-align: center;
+  background: #f8f9ff;
+}
+
+.package-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.package-card {
+  background: white;
+  padding: 40px;
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.package-card:hover {
+  transform: translateY(-10px);
+}
+
+.package-card span {
+  display: block;
+  margin: 15px 0;
+  font-size: 20px;
+  color: #ff5e57;
+  font-weight: bold;
+}
+
+.package-card button {
+  padding: 10px 25px;
+  border: none;
+  background: #ff5e57;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.package-card button:hover {
+  background: #e04842;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+  padding: 100px 80px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-image {
+  flex: 1;
+  height: 400px;
+  border-radius: 20px;
+  background: url("https://images.unsplash.com/photo-1488646953014-85cb44e25828")
+  no-repeat center/cover;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.about-stats h2 {
+  color: #ff5e57;
+}
+
+/* ================= CONTACT SECTION ================= */
+
+.contact-section {
+  padding: 100px 80px;
+  background: #f8f9ff;
+}
+
+.contact-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+/* LEFT SIDE DESTINATION IMAGE */
+.contact-image {
+  flex: 1;
+  height: 450px;
+  border-radius: 20px;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
+  no-repeat center/cover;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  transition: 0.4s;
+}
+
+.contact-image:hover {
+  transform: scale(1.03);
+}
+
+/* RIGHT SIDE FORM */
+.contact-form-box {
+  flex: 1;
+}
+
+.contact-form-box h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.contact-form-box p {
+  margin-bottom: 30px;
+  color: #666;
+  font-size: 16px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff5e57;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: none;
+  background: #ff5e57;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #e04842;
+}
+/* ================= FOOTER ================= */
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: #111;
+  color: white;
+}
